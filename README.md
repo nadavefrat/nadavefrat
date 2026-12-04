@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Nadav 👋
 
-<!--
-**nadavefrat/nadavefrat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS + Bioengineering @ UIUC. I build machine learning models for biological and health data.
 
-Here are some ideas to get you started:
+**Research**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Maslov Lab, Carl R. Woese Institute for Genomic Biology, UIUC** · *Aug 2024 – present*
+  Building deep-learning models that predict condition-specific gene expression from Evo 2 DNA language-model embeddings; designing and benchmarking CNN, transformer, and MLP heads on 350k+ examples with GPU training.
+
+- **Kashyap Lab, Mayo Clinic** · *SURF Fellow, Summer 2026*
+  Led an analysis of circulating plasma nanoplastics in healthy individuals and cancer patients, linking them to clinical data, gut microbiome composition (shotgun metagenomics), and diet.
+
+- **Snyder Lab, Stanford** · *Summer 2025*
+  Co-author, *Towards Precision Environmental Health: AERIS, a Research Agent for Air-Pollution Exposure Assessment*. NeurIPS 2026 Workshop on GenAI for Health.
+
+**Tools:** Python · R · PyTorch · Hugging Face · scikit-learn · pandas · Git
+
+📫 [LinkedIn] (https://www.linkedin.com/in/nadav-efrat/)
